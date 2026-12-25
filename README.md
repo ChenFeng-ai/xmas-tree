@@ -11,9 +11,15 @@
 
 ## 用 NFC 卡打开
 
-把下方地址写入 NFC 卡的 URL / NDEF 记录，手机碰一碰即可用浏览器打开：
+线上地址（把这条写入 NFC 卡的 URL / NDEF 记录，手机碰一碰即可用浏览器打开）：
 
-`https://<你的 GitHub 用户名>.github.io/xmas-tree/`
+**https://chenfeng-ai.github.io/xmas-tree/**
+
+> 写入 NFC 时选择 URL / URI / NDEF 记录类型，内容就是上面的 `https://` 地址。页面是公开的，任何拿到链接的人都能打开。
+
+## 更新页面
+
+修改 `index.html` 后，推送或上传到 `main` 分支，GitHub Pages 会自动重新部署（通常需要一两分钟）。
 
 ## 第三方组件
 
